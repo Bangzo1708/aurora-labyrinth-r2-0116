@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a33">
+<title>Aurora Labyrinth — The Prism Vault</title>
+<meta name="description" content="A neon maze game: guide the prism fox through five realms, find the prism keys, dodge the sentinels and escape through the golden EXIT portal.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #050f1e;
+    display: grid; place-items: center;
+    font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  }
+  #game {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+    box-shadow: 0 0 90px rgba(55, 224, 255, 0.28);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"
+  aria-label="Aurora Labyrinth: a maze game. Move the prism fox with WASD or arrow keys, or click a corridor to auto-walk. Find every prism key, avoid the sentinels, and reach the golden EXIT portal. Shift dashes, E fires a lantern pulse."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
